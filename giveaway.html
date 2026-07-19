@@ -41,19 +41,49 @@
         <img class="logo__img" src="assets/logos/lingua-nav.svg" alt="Lingua" width="148" height="38" />
       </a>
 
+      <nav aria-label="Main navigation">
+        <ul class="nav__links">
+          <li><a href="index.html#services">Services</a></li>
+          <li><a href="index.html#programs">Programs</a></li>
+          <li><a href="results.html">Results</a></li>
+          <li><a href="index.html#free-det">Giveaway</a></li>
+          <li><a href="partners.html">Partners</a></li>
+        </ul>
+      </nav>
+
       <div class="nav__actions">
         <div class="lang-switch" aria-label="Language">
           <a href="giveaway.html" class="lang-switch__link is-active" lang="en" hreflang="en" aria-current="page">EN</a>
           <a href="am/giveaway.html" class="lang-switch__link" lang="am" hreflang="am">አማ</a>
         </div>
-        <a href="index.html#free-det" class="entry__back">
-          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-            <path d="M13 8H3M7 4L3 8l4 4" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-          Back to details
-        </a>
+        <a href="index.html#contact" class="btn btn--teal nav__cta--desktop">Book Consultation</a>
       </div>
+
+      <button
+        class="nav__toggle"
+        type="button"
+        aria-label="Open menu"
+        aria-expanded="false"
+        aria-controls="mobile-nav"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
     </div>
+
+    <nav id="mobile-nav" class="nav__mobile" aria-label="Mobile navigation">
+      <a href="index.html#services">Services</a>
+      <a href="index.html#programs">Programs</a>
+      <a href="results.html">Results</a>
+      <a href="index.html#free-det">Giveaway</a>
+      <a href="partners.html">Partners</a>
+      <div class="lang-switch" aria-label="Language">
+        <a href="giveaway.html" class="lang-switch__link is-active" lang="en" hreflang="en" aria-current="page">EN</a>
+        <a href="am/giveaway.html" class="lang-switch__link" lang="am" hreflang="am">አማ</a>
+      </div>
+      <a href="index.html#contact" class="btn btn--teal">Book Consultation</a>
+    </nav>
   </header>
 
   <main class="entry">
@@ -98,8 +128,8 @@
         </div>
         <h2 class="entry__done-title">You’re signed up</h2>
         <p class="entry__done-text">
-          We’ll contact you when giveaways begin in September 2026, or sooner if you’re selected.
-          Keep an eye on your email and phone.
+          We’ll reach out for further information to proceed with the next stage of selection and the winner draw.
+          Keep an eye on your email, phone, and Telegram.
         </p>
         <a href="index.html" class="btn btn--teal">Back to Lingua</a>
       </div>
@@ -109,24 +139,8 @@
       <form id="det-giveaway-form" class="entry__form" novalidate>
         <!-- Step 1: Details -->
         <section class="entry__panel is-active" data-step="1" aria-labelledby="step1-title">
-          <h2 id="step1-title" class="entry__panel-title">About the giveaway</h2>
+          <h2 id="step1-title" class="entry__panel-title">What’s included</h2>
 
-          <div class="entry__panel-intro">
-            <p>
-              We know $70 for an English test isn’t small — especially when you’re already stretching
-              every birr toward study abroad.
-            </p>
-            <p>
-              Starting September 2026, Lingua will sponsor one student across Ethiopia each month with a
-              full Duolingo English Test, a free testing room, and preparation support.
-            </p>
-            <p>
-              You don’t need to be enrolled with us. If studying abroad is on your mind, you’re welcome here.
-              Sign up below and we’ll have you on our list from day one.
-            </p>
-          </div>
-
-          <h3 class="entry__panel-subtitle">What’s included</h3>
           <ul class="entry__perks" aria-label="What’s included">
             <li>Giveaways begin September 2026</li>
             <li>Full Duolingo English Test worth $70</li>
@@ -252,8 +266,8 @@
           </dl>
 
           <p class="entry__privacy">
-            By submitting, you agree to be contacted about the Duolingo English Test giveaway starting September 2026.
-            Selection considers scholarship readiness, educational background, financial readiness, and impact.
+            By submitting, you agree to be contacted about the Duolingo English Test giveaway.
+            We will reach out for further information to proceed with the next stage of selection and the winner draw.
             We won’t share your details with third parties.
           </p>
 
@@ -279,6 +293,7 @@
     </div>
   </footer>
 
+  <script src="js/main.js"></script>
   <script src="js/config.js"></script>
   <script src="js/form.js"></script>
 </body>

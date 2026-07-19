@@ -37,19 +37,49 @@
         <img class="logo__img" src="../assets/logos/lingua-nav.svg" alt="Lingua" width="148" height="38" />
       </a>
 
+      <nav aria-label="ዋና አሰሳ">
+        <ul class="nav__links">
+          <li><a href="index.html#services">አገልግሎቶች</a></li>
+          <li><a href="index.html#programs">ፕሮግራሞች</a></li>
+          <li><a href="results.html">ውጤቶች</a></li>
+          <li><a href="index.html#free-det">ስጦታ</a></li>
+          <li><a href="partners.html">አጋሮች</a></li>
+        </ul>
+      </nav>
+
       <div class="nav__actions">
         <div class="lang-switch" aria-label="ቋንቋ">
           <a href="../giveaway.html" class="lang-switch__link" lang="en" hreflang="en">EN</a>
           <a href="giveaway.html" class="lang-switch__link is-active" lang="am" hreflang="am" aria-current="page">አማ</a>
         </div>
-        <a href="index.html#free-det" class="entry__back">
-          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-            <path d="M13 8H3M7 4L3 8l4 4" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-          ወደ ዝርዝር ተመለስ
-        </a>
+        <a href="../index.html#contact" class="btn btn--teal nav__cta--desktop">ምክክር ይያዙ</a>
       </div>
+
+      <button
+        class="nav__toggle"
+        type="button"
+        aria-label="ምናሌ ክፈት"
+        aria-expanded="false"
+        aria-controls="mobile-nav"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
     </div>
+
+    <nav id="mobile-nav" class="nav__mobile" aria-label="የሞባይል አሰሳ">
+      <a href="index.html#services">አገልግሎቶች</a>
+      <a href="index.html#programs">ፕሮግራሞች</a>
+      <a href="results.html">ውጤቶች</a>
+      <a href="index.html#free-det">ስጦታ</a>
+      <a href="partners.html">አጋሮች</a>
+      <div class="lang-switch" aria-label="ቋንቋ">
+        <a href="../giveaway.html" class="lang-switch__link" lang="en" hreflang="en">EN</a>
+        <a href="giveaway.html" class="lang-switch__link is-active" lang="am" hreflang="am" aria-current="page">አማ</a>
+      </div>
+      <a href="../index.html#contact" class="btn btn--teal">ምክክር ይያዙ</a>
+    </nav>
   </header>
 
   <main class="entry">
@@ -94,8 +124,8 @@
         </div>
         <h2 class="entry__done-title">ተመዝግበዋል</h2>
         <p class="entry__done-text">
-          ስጦታዎች በመስከረም 2026 ሲጀምሩ፣ ወይም ከተመረጡ በፊት፣ እናገኝዎታለን።
-          ኢሜይልዎን እና ስልክዎን ይከታተሉ።
+          ለቀጣዩ የምርጫ ደረጃ እና የአሸናፊ እጣ ለመቀጠል ተጨማሪ መረጃ እናገኝዎታለን።
+          ኢሜይልዎን፣ ስልክዎን እና ቴሌግራምዎን ይከታተሉ።
         </p>
         <a href="index.html" class="btn btn--teal">ወደ ሊንጉዋ ተመለስ</a>
       </div>
@@ -222,8 +252,8 @@
           </dl>
 
           <p class="entry__privacy">
-            በመላክዎ፣ ከመስከረም 2026 ጀምሮ ስለ ዱኦሊንጎ እንግሊዝኛ ፈተና ስጦታ እንድናገኝዎት ይስማማሉ።
-            ምርጫ የስኮላርሺፕ ዝግጁነት፣ የትምህርት ዳራ፣ የገንዘብ ዝግጁነት እና ተጽዕኖን ያስብል።
+            በመላክዎ፣ ስለ ዱኦሊንጎ እንግሊዝኛ ፈተና ስጦታ እንድናገኝዎት ይስማማሉ።
+            ለቀጣዩ የምርጫ ደረጃ እና የአሸናፊ እጣ ለመቀጠል ተጨማሪ መረጃ እናገኝዎታለን።
             ዝርዝርዎን ለሶስተኛ ወገኖች አንጋራም።
           </p>
 
@@ -249,6 +279,7 @@
     </div>
   </footer>
 
+  <script src="../js/main.js"></script>
   <script src="../js/config.js"></script>
   <script src="../js/form.js"></script>
 </body>
