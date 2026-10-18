@@ -1,0 +1,29 @@
+{
+  "redirects": [
+    { "source": "/am/",                                              "destination": "/",         "permanent": true },
+    { "source": "/am",                                               "destination": "/",         "permanent": true },
+    { "source": "/am/results",                                       "destination": "/results",  "permanent": true },
+    { "source": "/am/giveaway",                                      "destination": "/giveaway", "permanent": true },
+    { "source": "/am/partners",                                      "destination": "/partners", "permanent": true },
+    { "source": "/am/faq",                                           "destination": "/faq",      "permanent": true },
+    { "source": "/am/testimonials",                                  "destination": "/results",  "permanent": true },
+    { "source": "/am/duolingo-test-preparation",                     "destination": "/",         "permanent": true },
+    { "source": "/am/duolingo-test-center-addis-ababa",              "destination": "/",         "permanent": true },
+    { "source": "/am/duolingo-english-test-ethiopia",                "destination": "/",         "permanent": true },
+    { "source": "/am/duolingo-english-test-price-ethiopia",          "destination": "/",         "permanent": true },
+    { "source": "/am/duolingo-vs-toefl",                             "destination": "/",         "permanent": true },
+    { "source": "/am/ielts-in-ethiopia",                             "destination": "/",         "permanent": true },
+    { "source": "/am/toefl-in-ethiopia",                             "destination": "/",         "permanent": true },
+    { "source": "/am/blog/:path*",                                   "destination": "/",         "permanent": true },
+    { "source": "/am/:path*",                                        "destination": "/",         "permanent": true },
+    { "source": "/testimonials",                                     "destination": "/results",  "permanent": true },
+    { "source": "/duolingo-test-materials",                          "destination": "/",         "permanent": true },
+    { "source": "/duolingo-test-preparation",                        "destination": "/",         "permanent": true },
+    { "source": "/duolingo-test-center-addis-ababa",                 "destination": "/",         "permanent": true },
+    { "source": "/duolingo-english-test-ethiopia",                   "destination": "/",         "permanent": true },
+    { "source": "/duolingo-english-test-price-ethiopia",             "destination": "/",         "permanent": true },
+    { "source": "/duolingo-vs-toefl",                                "destination": "/",         "permanent": true },
+    { "source": "/ielts-in-ethiopia",                                "destination": "/",         "permanent": true },
+    { "source": "/toefl-in-ethiopia",                                "destination": "/",         "permanent": true }
+  ]
+}

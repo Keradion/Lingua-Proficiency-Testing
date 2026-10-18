@@ -9,28 +9,28 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://linguatesting.com/faq.html</loc>
+    <loc>https://linguatesting.com/faq</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://linguatesting.com/giveaway.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://linguatesting.com/giveaway.html" />
-    <xhtml:link rel="alternate" hreflang="am" href="https://linguatesting.com/am/giveaway.html" />
+    <loc>https://linguatesting.com/giveaway</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linguatesting.com/giveaway" />
+    <xhtml:link rel="alternate" hreflang="am" href="https://linguatesting.com/am/giveaway" />
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://linguatesting.com/partners.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://linguatesting.com/partners.html" />
-    <xhtml:link rel="alternate" hreflang="am" href="https://linguatesting.com/am/partners.html" />
+    <loc>https://linguatesting.com/partners</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linguatesting.com/partners" />
+    <xhtml:link rel="alternate" hreflang="am" href="https://linguatesting.com/am/partners" />
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://linguatesting.com/results.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://linguatesting.com/results.html" />
-    <xhtml:link rel="alternate" hreflang="am" href="https://linguatesting.com/am/results.html" />
+    <loc>https://linguatesting.com/results</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linguatesting.com/results" />
+    <xhtml:link rel="alternate" hreflang="am" href="https://linguatesting.com/am/results" />
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -42,23 +42,23 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://linguatesting.com/am/giveaway.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://linguatesting.com/giveaway.html" />
-    <xhtml:link rel="alternate" hreflang="am" href="https://linguatesting.com/am/giveaway.html" />
+    <loc>https://linguatesting.com/am/giveaway</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linguatesting.com/giveaway" />
+    <xhtml:link rel="alternate" hreflang="am" href="https://linguatesting.com/am/giveaway" />
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://linguatesting.com/am/partners.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://linguatesting.com/partners.html" />
-    <xhtml:link rel="alternate" hreflang="am" href="https://linguatesting.com/am/partners.html" />
+    <loc>https://linguatesting.com/am/partners</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linguatesting.com/partners" />
+    <xhtml:link rel="alternate" hreflang="am" href="https://linguatesting.com/am/partners" />
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://linguatesting.com/am/results.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://linguatesting.com/results.html" />
-    <xhtml:link rel="alternate" hreflang="am" href="https://linguatesting.com/am/results.html" />
+    <loc>https://linguatesting.com/am/results</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linguatesting.com/results" />
+    <xhtml:link rel="alternate" hreflang="am" href="https://linguatesting.com/am/results" />
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
